@@ -2,7 +2,7 @@
 
 Software Engineer with 3+ years of experience building scalable backend systems, enterprise applications, and APIs using **Node.js**, **ASP.NET Core**, and **Django**.
 
-I enjoy designing systems that solve real business problems—from enterprise ERP platforms to event management systems—while focusing on scalability, maintainability, security, and performance.
+I enjoy designing systems that solve real business problems while focusing on scalability, maintainability, security, and performance.
 
 ---
 
