@@ -9,22 +9,22 @@ I enjoy designing systems that solve real business problems while focusing on sc
 ## 🚀 What I Work With
 
 ### Backend
+- Django
+- Django REST Framework
 - Node.js
 - Express.js
 - NestJS
 - ASP.NET Core
-- Django
-- Django REST Framework
 
 ### Frontend
 - React
-- TypeScript
 - JavaScript
+- TypeScript
 
 ### Databases
-- SQL Server
 - PostgreSQL
 - MySQL
+- SQL Server
 - MongoDB
 
 ### Infrastructure
